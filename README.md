@@ -315,6 +315,21 @@ These aren't mods you play with on their own, but many of the mods below need th
 
 <table>
 <tr>
+<td align="center" width="380"><a href="mods/mhguswitchsaveeditorfrrw6/preview.jpg"><img src="mods/mhguswitchsaveeditorfrrw6/card.jpg" width="360" alt="mhguswitchsaveeditorfrrw6 preview"></a></td>
+<td width="520">
+<h3><a href="mods/mhguswitchsaveeditorfrrw6/README.md">MHGUswitchSaveEditorFrRw6</a> 🟢</h3>
+<b>Author:</b> R0NEwesker60<br>
+<b>Download:</b> <a href="https://github.com/R0NEwesker60/MHGUswitchSaveEditorFrRw6">GitHub</a><br>
+<b>Requires <a href="mods/forge/README.md">Forge</a>:</b> No<br>
+<b>Tested recomp version:</b> 0.18.0<br>
+<b>Tested platform:</b> Windows<br>
+<a href="mods/mhguswitchsaveeditorfrrw6/README.md">Install steps and details</a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td align="center" width="380"><a href="mods/modern-weapon-trees-armor-trees-wishlist/preview.jpg"><img src="mods/modern-weapon-trees-armor-trees-wishlist/card.jpg" width="360" alt="modern-weapon-trees-armor-trees-wishlist preview"></a></td>
 <td width="520">
 <h3><a href="mods/modern-weapon-trees-armor-trees-wishlist/README.md">Modern Weapon trees/Armor Trees/Wishlist</a> 🟢</h3>
