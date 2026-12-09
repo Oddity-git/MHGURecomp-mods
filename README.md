@@ -302,6 +302,21 @@ These aren't mods you play with on their own, but many of the mods below need th
 <tr>
 <td align="center" width="380"><sub>No preview yet</sub></td>
 <td width="520">
+<h3><a href="mods/mhgurecomp-focuscamera/README.md">MHGURecomp FocusCamera</a> 🟢</h3>
+<b>Author:</b> hafidzmaulana<br>
+<b>Download:</b> <a href="https://github.com/hafidzmaulana/MHGURecomp-FocusCamera">GitHub</a><br>
+<b>Requires <a href="mods/forge/README.md">Forge</a>:</b> Yes (2.0.0)<br>
+<b>Tested recomp version:</b> 0.21.5<br>
+<b>Tested platform:</b> Windows<br>
+<a href="mods/mhgurecomp-focuscamera/README.md">Install steps and details</a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" width="380"><sub>No preview yet</sub></td>
+<td width="520">
 <h3><a href="mods/mhgurecomp-magnet-spike/README.md">MHGURecomp Magnet Spike</a> 🟢</h3>
 <b>Author:</b> 403JT<br>
 <b>Download:</b> <a href="https://github.com/403JT/MHGURecomp-Magnet-Spike">GitHub</a><br>
