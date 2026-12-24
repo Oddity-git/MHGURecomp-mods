@@ -27,7 +27,7 @@ Browse weapon trees, preview armor sets and individual pieces, filter equipment 
 2. Extract **UI-Revamp.zip** into the game's `mods` directory. Replace the old `UI-Native-Rework` folder if upgrading.
 3. Check that the plugin is at `mods/UI-Native-Rework/romfs/nativeNX/plugins/ui_native_rework.nro` and restart the game.
 
-Alternatively, [MHGU Mod Updater](https://github.com/Rikiar73574/mhgu-mod-updater) v0.1.4 or later installs UI Revamp along with its other managed mods.
+After manual installation, [MHGU Mod Updater](https://github.com/Rikiar73574/mhgu-mod-updater) v0.1.5 or later keeps UI Revamp up to date. It skips missing installations.
 
 ## Known issues
 
