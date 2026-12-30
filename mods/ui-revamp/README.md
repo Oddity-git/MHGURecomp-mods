@@ -24,10 +24,10 @@ Browse weapon trees, preview armor sets and individual pieces, filter equipment 
 ## Install
 
 1. Close MHGU Recomp and check that Forge is enabled.
-2. Extract **UI-Revamp.zip** into the game's `mods` directory. Replace the old `UI-Native-Rework` folder if upgrading.
-3. Check that the plugin is at `mods/UI-Native-Rework/romfs/nativeNX/plugins/ui_native_rework.nro` and restart the game.
+2. If upgrading manually, move the old `UI-Native-Rework` folder outside `mods` first. Extract **UI-Revamp.zip** into the game's `mods` directory.
+3. Check that the plugin is at `mods/ui-revamp/romfs/nativeNX/plugins/ui_revamp.nro` and restart the game.
 
-After manual installation, [MHGU Mod Updater](https://github.com/Rikiar73574/mhgu-mod-updater) v0.1.5 or later keeps UI Revamp up to date. It skips missing installations.
+After manual installation, [MHGU Mod Updater](https://github.com/Rikiar73574/mhgu-mod-updater) v0.1.8 or later migrates existing installations and keeps UI Revamp up to date.
 
 ## Known issues
 
