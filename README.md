@@ -420,6 +420,21 @@ These aren't mods you play with on their own, but many of the mods below need th
 
 <table>
 <tr>
+<td align="center" width="380"><a href="mods/ui-revamp/preview.jpg"><img src="mods/ui-revamp/card.jpg" width="360" alt="ui-revamp preview"></a></td>
+<td width="520">
+<h3><a href="mods/ui-revamp/README.md">UI Revamp</a> 🟢</h3>
+<b>Author:</b> <a href="https://github.com/Rikiar73574">Rikiar73574</a><br>
+<b>Download:</b> <a href="https://github.com/Rikiar73574/mhgu-ui-revamp/releases/latest">GitHub (latest release)</a><br>
+<b>Requires <a href="mods/forge/README.md">Forge</a>:</b> Yes<br>
+<b>Tested recomp version:</b> 0.24.0 and local development build<br>
+<b>Tested platform:</b> Linux and Wine<br>
+<a href="mods/ui-revamp/README.md">Install steps and details</a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td align="center" width="380"><a href="mods/uiscale-hud-scale-and-layout-editor/preview.jpg"><img src="mods/uiscale-hud-scale-and-layout-editor/card.jpg" width="360" alt="uiscale-hud-scale-and-layout-editor preview"></a></td>
 <td width="520">
 <h3><a href="mods/uiscale-hud-scale-and-layout-editor/README.md">UIScale - HUD Scale and Layout Editor</a> 🟢</h3>
