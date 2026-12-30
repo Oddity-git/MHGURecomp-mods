@@ -726,6 +726,21 @@ Cheats tested with MHGU Recomp. **Installing a cheat:** add the cheat's text to 
 </details>
 
 <details>
+<summary><b>Palico/Prowler EXP x32</b></summary>
+
+<b>What it does:</b> Increases Palico EXP growth rate. Works in Training, Dojo, and on Prowlers. Replace the last bit of hex to choose what multiplier you&#x27;d like. Defaulted to 32x. • 2x: E0860080 • 4x: E0860100 • 8x: E0860180 • 16x: E0860200 • 32x: E0860280 • 64x: E0860300<br>
+<b>Tested recomp version:</b> 0.21.7<br>
+<b>Tested platform:</b> Windows
+
+
+```text
+[Palico/Prowler EXP x32]
+04000000 000E7C80 E0860280
+```
+
+</details>
+
+<details>
 <summary><b>Skill points x2</b></summary>
 
 <b>What it does:</b> Doubles value of skill points from armor<br>
